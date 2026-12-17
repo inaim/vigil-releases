@@ -9,7 +9,6 @@ Download the latest installers from **[Releases](https://github.com/inaim/vigil-
 | macOS 11+ (Apple Silicon and Intel) | `Vigil_macOS_universal.dmg` |
 | Windows 10/11 (64-bit) | `Vigil_Windows_x64-setup.exe` |
 | Linux x86-64 (Debian/Ubuntu) | `Vigil_Linux_amd64.deb` |
-| Linux x86-64 (other distros) | `Vigil_Linux_amd64.AppImage` |
 
 **First open:** these builds are not yet code-signed.
 - macOS: right-click the app, choose **Open**, then **Open** again.
